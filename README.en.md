@@ -1,5 +1,7 @@
 # Apology and Compliance Statement
 
+This English translation is provided for convenience only; the Chinese version prevails.
+
 This repository contains no code or materials from the BakaSU project or the former `BakaSU_DFRoot_grass` project. It retains only this compliance statement and apology.
 
 I am BrotherFPV, author of the former `BakaSU_DFRoot_grass` project. After being alerted by others, I have come to realize that the project had the following issues:
